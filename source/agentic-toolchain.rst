@@ -187,6 +187,9 @@ development. In your application project, you can create a new folder.
     cd .pi
     touch SYSTEM.md
 
+Find the template for the system prompt at `iwillig/clojure-system-prompt on 
+GitHub<https://github.com/iwillig/clojure-system-prompt>`_.
+
 Please review the PI Agent configuration `documentation
 <https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent#customization>`_
 for more details.
